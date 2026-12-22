@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B1324" />
+  <rect x="34" y="34" width="444" height="444" rx="88" fill="#111C33" stroke="#1E3156" stroke-width="6" />
+  <!-- Stylized oil drop + chevron gear motif -->
+  <path
+    d="M256 96 C256 96 154 218 154 294 C154 352 199.7 398 256 398 C312.3 398 358 352 358 294 C358 218 256 96 256 96 Z"
+    fill="#F97316"
+  />
+  <path
+    d="M256 152 C256 152 192 238 192 292 C192 328.4 220.6 358 256 358 C291.4 358 320 328.4 320 292 C320 238 256 152 256 152 Z"
+    fill="#0B1324"
+  />
+  <path d="M216 296 L244 268 L256 280 L268 268 L296 296 L278 314 L256 292 L234 314 Z" fill="#F97316" />
+  <rect x="192" y="420" width="128" height="14" rx="7" fill="#334155" />
+</svg>

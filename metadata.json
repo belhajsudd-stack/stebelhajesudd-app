@@ -1,0 +1,6 @@
+{
+  "name": "MOTORXIA",
+  "description": "Application mobile-first offline pour la gestion complète de MOTORXIA (huiles moteur, Marrakech) en Darija et Français.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

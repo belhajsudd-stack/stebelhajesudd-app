@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Playfair Display", "Cairo", Georgia, serif;
+  --font-sans: "Inter", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Cairo", "Inter", sans-serif;
+
+  --color-mx-navy: #111111;
+  --color-mx-blue: #9A7B4A;
+  --color-mx-ice: #FDF6E9;
+  --color-mx-border: #E8DDC8;
+  --color-mx-gold: #9A7B4A;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDF6E9;
+    background-image:
+      radial-gradient(ellipse at 20% 10%, rgba(201, 168, 106, 0.25), transparent 50%),
+      radial-gradient(ellipse at 90% 90%, rgba(201, 168, 106, 0.18), transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    min-height: 100dvh;
+    color: #111111;
+  }
+
+  .dark body {
+    background: linear-gradient(180deg, #0D0C0A 0%, #161411 65%);
+    color: #FAF6EE;
+  }
+
+  h1, h2, h3, .font-serif-luxury {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer components {
+  .mx-canvas {
+    background-color: #FDF6E9;
+    background-image:
+      radial-gradient(ellipse at 20% 10%, rgba(201, 168, 106, 0.25), transparent 50%),
+      radial-gradient(ellipse at 90% 90%, rgba(201, 168, 106, 0.18), transparent 50%);
+    background-attachment: fixed;
+  }
+
+  .dark .mx-canvas {
+    background: linear-gradient(180deg, #0E0D0B 0%, #161411 65%);
+    background-image: none;
+  }
+
+  .mx-card {
+    background-color: #FFFDF9;
+    border: 1px solid #E8DDC8;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px -10px rgba(154, 123, 74, 0.12), 0 2px 6px rgba(0, 0, 0, 0.02);
+  }
+
+  .dark .mx-card {
+    background-color: #1B1915;
+    border: 1px solid rgba(201, 168, 106, 0.2);
+    box-shadow: 0 14px 34px -18px rgba(0, 0, 0, 0.6);
+  }
+
+  .mx-btn-primary {
+    background: linear-gradient(180deg, #C69A5B 0%, #9A7B4A 100%);
+    color: #FFFFFF;
+    border-radius: 14px;
+    box-shadow: 0 10px 20px rgba(154, 123, 74, 0.28);
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), opacity 150ms ease, box-shadow 150ms ease;
+  }
+
+  .mx-btn-primary:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 24px rgba(154, 123, 74, 0.36);
+  }
+
+  .mx-btn-primary:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  .mx-btn-primary:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  .mx-btn-outline {
+    background: #FFFDF8;
+    color: #111111;
+    border: 1px solid #D9C9A3;
+    border-radius: 14px;
+    transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+  }
+
+  .mx-btn-outline:hover:not(:disabled) {
+    background: #FFF6E6;
+    border-color: #9A7B4A;
+  }
+
+  .dark .mx-btn-outline {
+    background: #211E19;
+    color: #FAF6EE;
+    border-color: rgba(201, 168, 106, 0.3);
+  }
+
+  .mx-input {
+    background: #FFFFFF;
+    border: 1px solid #E8DDC8;
+    border-radius: 14px;
+    color: #111111;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .mx-input:focus {
+    outline: none;
+    border-color: #9A7B4A;
+    box-shadow: 0 0 0 3px rgba(154, 123, 74, 0.14);
+  }
+
+  .dark .mx-input {
+    background: #171511;
+    border-color: rgba(201, 168, 106, 0.28);
+    color: #FAF6EE;
+  }
+
+  .logo img,
+  .mx-logo-img {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    mix-blend-mode: normal;
+    image-rendering: high-quality;
+  }
+}
+
+/* Offline arabesque geometric wallpaper matching the champagne gold reference HTML */
+.mx-star-wallpaper {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239A7B4A' stroke-width='0.9'%3E%3Cpath d='M40 0 L52 28 L80 40 L52 52 L40 80 L28 52 L0 40 L28 28 Z'/%3E%3Cpath d='M40 16 L47 33 L64 40 L47 47 L40 64 L33 47 L16 40 L33 33 Z'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.08;
+}
+
+.dark .mx-star-wallpaper {
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C9A86A' stroke-width='0.9'%3E%3Cpath d='M40 0 L52 28 L80 40 L52 52 L40 80 L28 52 L0 40 L28 28 Z'/%3E%3Cpath d='M40 16 L47 33 L64 40 L47 47 L40 64 L33 47 L16 40 L33 33 Z'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.06;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.16);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-sheet {
+    display: block !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+.safe-pb {
+  padding-bottom: max(env(safe-area-inset-bottom), 10px);
+}
